@@ -455,7 +455,7 @@ function App() {
             </button>
           </section>
           <ImportPanel onImport={importTree} onMapNameFromFile={setMapName} />
-          <ExportPanel tree={tree} mapName={mapName} filenameForExport={sanitizeFilename(mapName)} />
+          <ExportPanel tree={tree} filenameForExport={sanitizeFilename(mapName)} />
         </aside>
 
         <section className="editor-pane" tabIndex={0} title="Map and editor — N: add node, Delete: remove, Esc: deselect">
